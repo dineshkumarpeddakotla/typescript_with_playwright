@@ -1,0 +1,25 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "main": "first_type_script.js",
+  "scripts": {
+    "test": "playwright test",
+    "bdd": "cucumber-js",
+    "bdd:watch": "cucumber-js --watch",
+    "bdd:parallel": "cucumber-js --parallel 4",
+    "allure:report": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.1",
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.0.3",
+    "allure-commandline": "^2.25.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "winston": "^3.11.0"
+  }
+}
